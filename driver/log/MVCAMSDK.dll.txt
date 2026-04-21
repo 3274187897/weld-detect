@@ -1,0 +1,45 @@
+﻿2024-09-10 17:36:49.438 INFO  [1972] [CameraInit@862] CameraInit enter, SDKVersion:2.1.10.181
+ProductSeries:Usb3Camera0
+FriendlyName:Camera HT-SUA502C#0001-0006
+LinkName:VID_F622&PID_D506
+DriverVersion:3.0.0.142
+SensorType:CMOS 5.0M
+PortType:USB3.0
+Sn:041062720368
+Instance:0
+2024-09-10 17:36:49.439 INFO  [1972] [CMVCAMSDK::CameraInit@520] Before load interface
+2024-09-10 17:36:49.442 INFO  [1972] [CMVCAMSDK::CameraInit@528] Before load isp
+2024-09-10 17:36:49.567 INFO  [1972] [CMVCAMSDK::CameraInit@543] Before instance init
+2024-09-10 17:36:50.373 INFO  [1972] [CMVCAMSDK::CameraInit@545] After instance init ret:0
+2024-09-10 17:36:50.375 INFO  [1972] [CameraInit@930] CameraInit return, status:0,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368
+2024-09-10 17:39:43.709 INFO  [1972] [CameraUnInit@1066] CameraUnInit ,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368
+2024-09-15 13:48:40.632 INFO  [8284] [CameraInit@862] CameraInit enter, SDKVersion:2.1.10.181
+ProductSeries:Usb3Camera0
+FriendlyName:Camera HT-SUA502C#0001-0006
+LinkName:VID_F622&PID_D506
+DriverVersion:3.0.0.142
+SensorType:CMOS 5.0M
+PortType:USB3.0
+Sn:041062720368
+Instance:0
+2024-09-15 13:48:40.633 INFO  [8284] [CMVCAMSDK::CameraInit@520] Before load interface
+2024-09-15 13:48:40.757 INFO  [8284] [CMVCAMSDK::CameraInit@528] Before load isp
+2024-09-15 13:48:40.907 INFO  [8284] [CMVCAMSDK::CameraInit@543] Before instance init
+2024-09-15 13:48:41.714 INFO  [8284] [CMVCAMSDK::CameraInit@545] After instance init ret:0
+2024-09-15 13:48:41.716 INFO  [8284] [CameraInit@930] CameraInit return, status:0,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368
+2024-09-15 13:48:43.486 INFO  [8284] [CameraUnInit@1066] CameraUnInit ,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368
+2024-09-15 13:49:36.200 INFO  [15408] [CameraInit@862] CameraInit enter, SDKVersion:2.1.10.181
+ProductSeries:Usb3Camera0
+FriendlyName:Camera HT-SUA502C#0001-0006
+LinkName:VID_F622&PID_D506
+DriverVersion:3.0.0.142
+SensorType:CMOS 5.0M
+PortType:USB3.0
+Sn:041062720368
+Instance:0
+2024-09-15 13:49:36.200 INFO  [15408] [CMVCAMSDK::CameraInit@520] Before load interface
+2024-09-15 13:49:36.201 INFO  [15408] [CMVCAMSDK::CameraInit@528] Before load isp
+2024-09-15 13:49:36.205 INFO  [15408] [CMVCAMSDK::CameraInit@543] Before instance init
+2024-09-15 13:49:37.012 INFO  [15408] [CMVCAMSDK::CameraInit@545] After instance init ret:0
+2024-09-15 13:49:37.012 INFO  [15408] [CameraInit@930] CameraInit return, status:0,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368
+2024-09-15 13:51:49.328 INFO  [15408] [CameraUnInit@1066] CameraUnInit ,FriendlyName:Camera HT-SUA502C#0001-0006,SN:041062720368

@@ -1,0 +1,4 @@
+Log file created at: 2025/04/24 15:24:45
+Running on machine: orangepiaipro-20t
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W0424 15:24:45.803740 45582 MVCameraBase.cpp:99] Device:(name:MV-SUA502C#0 sn:045090123048)Lost
