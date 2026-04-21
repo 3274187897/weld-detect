@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+driver/log/
+driver/Data/*.mvdat
+driver/Configs/*.config
+
+# Weld detect models - exclude model files but keep directory
+weld_detect/models/*.pt
+weld_detect/models/*.pth
+weld_detect/models/*.onnx
+weld_detect/models/*.h5
+weld_detect/models/*.pb
+weld_detect/models/*.ckpt
+weld_detect/models/*.weights
+
+# Keep the directory structure (add this at the end)
+!weld_detect/models/.gitkeep
